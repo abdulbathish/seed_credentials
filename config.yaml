@@ -1,0 +1,12 @@
+# Processing configuration used by the application
+processing:
+  batch_size: 1000
+  chunk_size: 1000
+  max_workers: 25
+  memory_limit_gb: 8
+  retry_count: 3
+  retry_delay: 0.1
+  timeout_seconds: 30
+  progress_interval: 2
+  gc_interval: 60
+  pool_multiplier: 2
